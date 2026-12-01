@@ -3,7 +3,7 @@ Locale::Codes::Script_Codes;
 
 # This file was automatically generated.  Any changes to this file will
 # be lost the next time 'harvest_data' is run.
-#    Generated on: Tue Sep  1 11:19:02 EDT 2026
+#    Generated on: Tue Dec  1 14:08:17 EST 2026
 
 use strict;
 require 5.006;
