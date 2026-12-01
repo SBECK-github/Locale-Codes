@@ -15,7 +15,7 @@ require 5.006;
 use Exporter qw(import);
 
 our($VERSION,@EXPORT);
-$VERSION   = '3.92';
+$VERSION='3.93';
 
 ################################################################################
 use if $] >= 5.027007, 'deprecate';

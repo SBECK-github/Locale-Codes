@@ -15,7 +15,7 @@ require 5.006;
 use Exporter qw(import);
 
 our($VERSION,@EXPORT);
-$VERSION   = '3.92';
+$VERSION='3.93';
 
 ################################################################################
 our(@CONSTANTS,%ALL_CODESETS);

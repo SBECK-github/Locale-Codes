@@ -23,7 +23,7 @@ use Mojo::DOM;
 use lib "./internal";
 
 our $VERSION;
-$VERSION='3.92';
+$VERSION='3.93';
 
 # Some required executables
 my @exe     = qw( wget xls2csv );
@@ -1692,7 +1692,7 @@ use warnings;
 use utf8;
 
 our(\$VERSION);
-\$VERSION='3.92';
+\$VERSION='3.93';
 
 \$Locale::Codes::Data{'$type'}{'id'} = '$ID';
 
